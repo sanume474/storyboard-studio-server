@@ -1,0 +1,13 @@
+name = "storyboard-studio-collab"
+main = "src/index.ts"
+compatibility_date = "2025-03-01"
+
+[durable_objects]
+bindings = [
+  { name = "PROJECT_INDEX", class_name = "ProjectIndexDO" },
+  { name = "PROJECT_ROOM", class_name = "ProjectRoomDO" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ProjectIndexDO", "ProjectRoomDO"]

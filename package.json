@@ -1,0 +1,22 @@
+{
+  "name": "storyboard-studio-server",
+  "private": true,
+  "version": "0.2.12",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "start": "node electron/launch.cjs",
+    "server:headless": "node standalone/local-server.cjs",
+    "dev:cf": "wrangler dev --port 8765 --local",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "electron": "^33.2.1",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.109.0"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
