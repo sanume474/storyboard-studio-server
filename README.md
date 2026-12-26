@@ -1,5 +1,8 @@
 # Storyboard Studio Server
 
+> [!NOTE]
+> 本プロジェクトの設計・実装・ドキュメント作成はすべて AI によって開発されています。
+
 **Storyboard Studio Server** は、Storyboard Studio の共同編集・クラウドプロジェクト管理・アカウント／招待管理を行うためのサーバーおよび管理コンソールアプリです。  
 **Windows ローカルサーバーアプリ（内蔵 Chromium 管理画面付き）** と **Cloudflare Workers（無料プラン対応）** の 2 通りの運用に対応しています。
 
